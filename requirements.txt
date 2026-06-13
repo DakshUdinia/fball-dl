@@ -1,0 +1,8 @@
+# fball-dl minimal requirements (for low-end device)
+# Inference runs on NumPy forward pass (no ML framework needed)
+
+numpy>=1.26.0
+httpx>=0.28.0
+python-dotenv>=1.2.0
+rich>=13.0.0
+google-genai>=1.7.0

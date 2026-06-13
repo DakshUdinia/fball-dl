@@ -1,0 +1,18 @@
+# fball-dl full requirements (for local PyTorch training + ONNX)
+# Install these on the machine that does training/fine-tuning
+
+numpy>=1.26.0
+httpx>=0.28.0
+python-dotenv>=1.2.0
+rich>=13.0.0
+google-genai>=1.7.0
+
+# Training
+torch>=2.0.0
+
+# Optional: Fastest CPU inference
+onnx>=1.15.0
+onnxruntime>=1.17.0
+
+# Development
+pytest>=8.0.0
